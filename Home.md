@@ -6,5 +6,5 @@ My primary research interests lie in computational genetics and proteomics.
 
 # Journal
 
-1. 
+1. [Account Setup](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/Account-Setup)
 
