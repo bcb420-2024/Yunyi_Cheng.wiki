@@ -3,7 +3,7 @@ After submitting an issue in the [Student Wiki repo](https://github.com/bcb420-2
 
 ## Objective
 
-- [X] Submit issue in the [Student Wiki repo](https://github.com/bcb420-2024/Student-Wiki/issues) with my GitHub name.
+- [X] Submit an issue in the [Student Wiki repo](https://github.com/bcb420-2024/Student-Wiki/issues) with my GitHub name.
 - [X] Set up my Student Wiki Page in the repo that I get added to.
 - [X] Start my course journal on my repo wiki.
 - [X] Add links to my wiki and repo to the main [Student Wiki](https://github.com/bcb420-2024/Student-Wiki/wiki).
@@ -43,7 +43,7 @@ With the container running, I clicked on its [port] (http://localhost:8787) and 
 
 # Conclusions and Takeaways
 
-- I pulled the general version of the image without specifying tags, and it was incompatible with the ARM64 architecture used by Apple chips. After the first lecture, I realized that I needed the image with a specific tag. Always doublecheck for Apple chip compatibility.
+- I pulled the general version of the image without specifying tags, and it was incompatible with the ARM64 architecture used by Apple chips. After the first lecture, I realized that I needed the image with a specific tag. Always double-check for Apple chip compatibility.
 
 - Now that I have a wiki, remember to document details about coursework progress.
 
@@ -53,4 +53,4 @@ With the container running, I clicked on its [port] (http://localhost:8787) and 
 
 # License
 
-This work is licensed under a [[Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/)](https://creativecommons.org/licenses/by/4.0/).
+This work is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
