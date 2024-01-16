@@ -43,13 +43,13 @@ With the container running, I clicked on its [port] (http://localhost:8787) and 
 
 # Conclusions and Takeaways
 
-- I pulled the general version of the image without specifying tags, and it was incompatible with the ARM64 architecture used by Apple chips. After the first lecture, I realized that I needed the image with a specific tag. Always double-check for Apple chip compatibility.
+- I pulled the general version of the image without specifying tags, and it was incompatible with the ARM64 architecture used by Apple chips. After the first lecture, I realized that I needed an image with a specific tag. Always double-check for Apple chip compatibility.
 
 - Now that I have a wiki, remember to document details about coursework progress.
 
 # Future Goals
 
-- [ ] Review R basics and bioinfo basics materials to prepare for the quiz.
+- [X] Review R basics and bioinfo basics materials to prepare for the quiz.
 
 # License
 
