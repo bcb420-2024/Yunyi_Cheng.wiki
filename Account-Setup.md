@@ -37,7 +37,7 @@ After submitting an issue in the [Student Wiki repo](https://github.com/bcb420-2
 docker run -e PASSWORD=... -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024-arm64
 ```
 
-With the container running, I clicked on its [port] (http://localhost:8787) and signed in to the RStudio using `rstudio` as the username and my password in the command mentioned above. I created an R notebook `test-notebook`, saved it to the working directory and shut down the container. Then I checked whether I can access the notebook after shutting down the container and restarted the container to reaccess the notebook.
+With the container running, I clicked on its [port](http://localhost:8787) and signed in to the RStudio using `rstudio` as the username and my password in the command mentioned above. I created an R notebook `test-notebook`, saved it to the working directory and shut down the container. Then I checked whether I can access the notebook after shutting down the container and restarted the container to reaccess the notebook.
 <img width="749" alt="Screenshot 2024-01-09 at 21 41 41" src="https://github.com/bcb420-2024/Yunyi_Cheng/assets/55462866/a12932f3-d053-4d55-bae7-0a0aea52be9d">
 
 
