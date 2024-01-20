@@ -1,4 +1,4 @@
-Welcome to my wiki!
+Welcome to my wiki! It will be regularly updated as the courses progresses.
 
 # Introduction
 I am Yunyi Cheng, a double specialist in Computer Science and Computational Biology. I am currently working with [Röst Lab](http://roestlab.org) on deep learning models for tandem mass spectrometry. My primary research interests lie in computational genetics and proteomics.
