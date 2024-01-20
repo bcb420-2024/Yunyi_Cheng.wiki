@@ -11,9 +11,11 @@ After submitting an issue in the [Student Wiki repo](https://github.com/bcb420-2
 - [X] Create a new image and container from the [bcb420 Dockerfile](https://hub.docker.com/repository/docker/risserlin/bcb420-base-image).
 - [X] Document my progress as a new entry in my journal.
 
-## Estimated Time Commitment
+## Time Commitment
 
-1 hour
+| Estimated| Actual |
+| -------- | -------|
+| 1 hour   | 1 hour |
 
 # Content
 
