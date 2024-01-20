@@ -9,7 +9,7 @@ After submitting an issue in the [Student Wiki repo](https://github.com/bcb420-2
 - [X] Add links to my wiki and repo to the main [Student Wiki](https://github.com/bcb420-2024/Student-Wiki/wiki).
 - [X] Download and install [docker](https://www.docker.com/products/docker-desktop).
 - [X] Create a new image and container from the [bcb420 Dockerfile](https://hub.docker.com/repository/docker/risserlin/bcb420-base-image).
-- [X] Document your progress as a new entry in your journal.
+- [X] Document my progress as a new entry in my journal.
 
 ## Estimated Time Commitment
 
