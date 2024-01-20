@@ -25,5 +25,5 @@ The authors explore the utility of workflow managers in bioinformatics. These to
 ## Results
 The paper highlights key features of workflow managers, compares commonly used approaches, and provides guidance for both computational and noncomputational users. It also outlines community-curated pipeline initiatives that allow users to perform complex analyses without manual workflow assembly.
 
-# Takeaways
+# Takeaway
 > Bioinformatics workflow managers are essential tools in biomedical research, significantly enhancing the reproducibility, scalability, and shareability of computational analyses in the era of complex data.
