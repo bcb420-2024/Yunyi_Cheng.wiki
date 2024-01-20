@@ -52,7 +52,3 @@ With the container running, I clicked on its [port](http://localhost:8787) and s
 # Future Goals
 
 - [X] Review R basics and bioinfo basics materials to prepare for the quiz.
-
-# License
-
-This work is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
