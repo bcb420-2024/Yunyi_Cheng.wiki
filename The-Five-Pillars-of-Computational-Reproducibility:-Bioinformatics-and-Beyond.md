@@ -25,4 +25,4 @@ The authors propose a framework called the "five pillars of reproducible computa
 The framework aims to ensure that computational research can be reproduced quickly and easily in the future. It's designed for bioinformaticians and data analysts but is also relevant to other scientific domains.
 
 # Takeaways
-> * Robust, reproducible practices are foundational to the progress and credibility of computational research.
+> Robust, reproducible practices are foundational to the progress and credibility of computational research.
