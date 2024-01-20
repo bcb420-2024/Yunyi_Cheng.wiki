@@ -60,7 +60,7 @@ Please see the file in `HW1` directory of my repository. I initialized a matrix 
 
 # Future Goals
 
-[X] R
+[X] Read more about version control on Docker.
 
 # License
 
