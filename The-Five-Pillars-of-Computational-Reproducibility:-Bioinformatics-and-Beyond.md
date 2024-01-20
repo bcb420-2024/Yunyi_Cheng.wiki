@@ -2,9 +2,9 @@
 reproducibility, computational research best practices
 
 # Links to Paper and GitHub Code
-[Paper Link](https://doi.org/10.1093/bib/bbad375)
+- [Paper Link](https://doi.org/10.1093/bib/bbad375)
 
-[GitHub Code](https://github.com/markziemann/5pillars)
+- [GitHub Code](https://github.com/markziemann/5pillars)
 
 # Highlights
 The paper introduces a framework for enhancing computational reproducibility in bioinformatics and beyond, emphasizing five core principles to ensure long-term reproducibility and reliability of computational research.
