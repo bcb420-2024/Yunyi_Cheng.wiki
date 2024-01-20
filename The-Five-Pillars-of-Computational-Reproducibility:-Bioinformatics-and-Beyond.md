@@ -1,7 +1,7 @@
 # Keywords
 reproducibility, computational research best practices
 
-# Links to Paper and GitHub Code
+# Links
 - [Paper Link](https://doi.org/10.1093/bib/bbad375)
 
 - [GitHub Code](https://github.com/markziemann/5pillars)
