@@ -22,9 +22,12 @@ I am Yunyi Cheng, a double specialist in Computer Science and Computational Biol
 # Journal
 
 ## Homework Assignment
-### 1. [Account Setup](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/Account-Setup)
-### 2. [Docker](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/Docker)
+1. [Account Setup](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/Account-Setup)
+2. [Docker](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/Docker)
+3. Assignment #1 - Dataset Selection and Initial Processing
+    1. [Dataset Selection](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/Assignment-%231:-Dataset-Selection)
+
 
 ## Literature Review
-### 1. [The Five Pillars of Computational Reproducibility: Bioinformatics and Beyond](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/The-Five-Pillars-of-Computational-Reproducibility:-Bioinformatics-and-Beyond)
-### 2. [Reproducible, scalable, and shareable analysis pipelines with bioinformatics workflow managers](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/_new)
+1. [5 Pillars of Reproducibility](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/The-Five-Pillars-of-Computational-Reproducibility:-Bioinformatics-and-Beyond)
+2. [Pipelines with Bioinformatics Workflow Managers](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/_new)
