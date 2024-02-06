@@ -14,7 +14,7 @@ Create a personal image, add custom libraries, implement an RNotebook (which sim
 * Define row names as gene1, gene2, gene3 ...
 * Compute the fold change for each gene.
 - [X] Push the Docker file and the basic RNotebook to my GitHub repo.
-- [X] Document your progress as a new entry in your journal.
+- [X] Document my progress as a new entry in your journal.
 
 ## Time Commitment
 
