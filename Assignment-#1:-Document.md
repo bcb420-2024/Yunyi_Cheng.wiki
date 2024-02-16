@@ -35,14 +35,18 @@ I tried to use the beta function as per Prof. Isserlin's instruction, but my dat
 
 ### Metadata
 
-- The o
-- Since 
+- The metadata was in complex format and the original raw data does not include either GSM numbers or conditions. I wrote functions to extract metadata information from GEO and then store them in `metadataDf`, and then I renamed the columns so that it contains group information, patient information, as well as GSM numbers for further lookup. All of these require manipulation of regex.
 
+- While merging metadata with count data, the data frame was changed into incorrect format, and I realized it was because I didn't check whether the metadata was df and that resulted in incorrect operations. I added code for checking and converting metadata to df and the problem was solved.
+
+### Normalization
+- First I need to convert the counts to DEG object, but then I found out that DEG does not automatically convert group information, which resulted in plain graph without distinction for groups. I then manually add the group information to DEG and problem was solved.
 
 # Conclusions and Takeaways
-* The dataset selection is the most significant part of the assignments, as it will determine the course of the whole project, thus double-checking for its methods, experiment setup, and data is vital.
+- Regex is very, very, important.
+
+- Remember to check data type before any manipulation.
 
 # Future Goals
 
-- [X] Read more thoroughly through the paper while waiting for the feedback.
-- [X] Check the feedback regularly.
+- [X] Explore the dataset more and play with it.
