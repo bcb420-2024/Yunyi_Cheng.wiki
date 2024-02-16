@@ -5,6 +5,7 @@
 2. [Docker](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/Docker)
 3. Assignment #1 - Dataset Selection and Initial Processing
     1. [Dataset Selection](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/Assignment-%231:-Dataset-Selection)
+    2. [Document](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/Assignment-%231:-Document)
 
 
 ## Literature Review
