@@ -47,7 +47,7 @@ There are multiple ambiguous genes, I corrected them manually and rerun the quer
 
 4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
 
-The result has changed, with the top terms returned in each data source being:
+The result has changed, with the top terms returned in each data source as follows.
 
     - GO: antigen processing and presentation
     - REAC: Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell
