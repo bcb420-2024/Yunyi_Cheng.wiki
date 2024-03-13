@@ -26,6 +26,9 @@ Take the normalized expression data created in Assignment #1 and rank my genes a
 #### Loading Dataset and Metadata
 There is an extra column at the beginning of data frames while reading from the previous `.csv` files. It was later found out that row names are not interpreted correctly in `read.csv` function, and adding the parameter `row.names=1` solved the problem.
 
+#### Creating MDS Plot
+Encountered error `Error in DGEList.default(counts = as.matrix(norm_counts), group = group_names) : Negative counts not allowed`. It was because I was trying to create a DGEList object in the edgeR package due to the presence of negative values in my normalized count data. In edgeR, count data is expected to be non-negative integers, as raw counts of sequencing reads should not be negative. I then switched to use `limma` and solved the problem.
+
 # Conclusions and Takeaways
 - Check for reading function parameters before using.
 
