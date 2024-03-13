@@ -21,13 +21,16 @@ Take the normalized expression data created in Assignment #1 and rank my genes a
 
 ## Problems Encountered
 
-### TBD
+### Differential Gene Expression
+
+#### Loading Dataset and Metadata
+There is an extra column at the beginning of data frames while reading from the previous `.csv` files. It was later found out that row names are not interpreted correctly in `read.csv` function, and adding the parameter `row.names=1` solved the problem.
 
 # Conclusions and Takeaways
-- Regex is very, very, important.
+- Check for reading function parameters before using.
 
-- Remember to check data type before any manipulation.
+- 
 
 # Future Goals
 
-- [X] Explore the dataset more and play with it.
+- [X] 
