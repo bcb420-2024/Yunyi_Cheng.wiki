@@ -29,6 +29,10 @@ There is an extra column at the beginning of data frames while reading from the 
 #### Creating MDS Plot
 Encountered error `Error in DGEList.default(counts = as.matrix(norm_counts), group = group_names) : Negative counts not allowed`. It was because I was trying to create a DGEList object in the edgeR package due to the presence of negative values in my normalized count data. In edgeR, count data is expected to be non-negative integers, as raw counts of sequencing reads should not be negative. I then switched to use `limma` and solved the problem.
 
+#### P-value calculation
+<img width="556" alt="Screenshot 2024-03-13 at 23 43 42" src="https://github.com/bcb420-2024/Yunyi_Cheng/assets/55462866/d18777db-2e45-4bf9-b81c-041c96ac07d7">
+When calculating top hits, all statistics are the same for all genes. It was found out that I did not set up the design matrix and reference correctly.
+
 # Conclusions and Takeaways
 - Check for reading function parameters before using.
 
