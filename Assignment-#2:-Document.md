@@ -19,6 +19,8 @@ Take the normalized expression data created in Assignment #1 and rank my genes a
 
 - Redo normalization from cleaned (but not normalized) data from A1 due to unwanted negative counts.
 - Try different heatmap plotting such as `pheatmap`, `ComplexHeatmap`.
+- Write an automated script to generate `.bib` references for packages used.
+- Read papers to support my findings.
 
 
 ## Problems Encountered
@@ -55,6 +57,8 @@ Encountered error `Error in DGEList.default(counts = as.matrix(norm_counts), gro
 
 - Choose normalization methods wisely as different methods will have different outcomes, and some are unwanted.
 
+- Start early to accommodate for personal urgency.
+
 # Future Goals
 
-- [X] 
+- [X] Review lectures and do some reading assignments.
