@@ -18,6 +18,7 @@ Take the normalized expression data created in Assignment #1 and rank my genes a
 ## Work Not Documented in Notebook
 
 - Redo normalization from cleaned (but not normalized) data from A1 due to unwanted negative counts.
+- Try different heatmap plotting such as `pheatmap`, `ComplexHeatmap`.
 
 
 ## Problems Encountered
@@ -40,6 +41,14 @@ Encountered error `Error in DGEList.default(counts = as.matrix(norm_counts), gro
 <img width="612" alt="Screenshot 2024-03-15 at 00 06 57" src="https://github.com/bcb420-2024/Yunyi_Cheng/assets/55462866/e5cd0d1c-eb43-4bdc-bc53-40f01b4d53fb">
 
 - Initially, only one gene passed FDR correction, and that's because my design matrix has flaws.
+
+#### Volcano Plotting
+
+- Got `Error in topTable$adj.P.Val : object of type 'closure' is not subsettable`, this is because I was passing a incorrect result object to the plotting function.
+
+#### Heatmap Plotting
+- Got`Error in Heatmap(top_genes, name = "expression", show_row_names = FALSE,  : 
+  argument 7 matches multiple formal arguments`. This is because metadata did not contain row names that correspond to the sample names in norm_counts, I set the row names of metadata to be column names in norm_counts.
 
 # Conclusions and Takeaways
 - Check for reading function parameters before using.
