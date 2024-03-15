@@ -17,6 +17,7 @@ Take the normalized expression data created in Assignment #1 and rank my genes a
 # Content
 ## Work Not Documented in Notebook
 
+- Redo normalization from cleaned (but not normalized) data from A1 due to unwanted negative counts.
 
 
 ## Problems Encountered
@@ -27,16 +28,23 @@ Take the normalized expression data created in Assignment #1 and rank my genes a
 There is an extra column at the beginning of data frames while reading from the previous `.csv` files. It was later found out that row names are not interpreted correctly in `read.csv` function, and adding the parameter `row.names=1` solved the problem.
 
 #### Creating MDS Plot
-Encountered error `Error in DGEList.default(counts = as.matrix(norm_counts), group = group_names) : Negative counts not allowed`. It was because I was trying to create a DGEList object in the edgeR package due to the presence of negative values in my normalized count data. In edgeR, count data is expected to be non-negative integers, as raw counts of sequencing reads should not be negative. I then switched to use `limma` and solved the problem.
+Encountered error `Error in DGEList.default(counts = as.matrix(norm_counts), group = group_names) : Negative counts not allowed`. It was because I was trying to create a DGEList object in the edgeR package due to the presence of negative values in my normalized count data. In edgeR, count data is expected to be non-negative integers, as raw counts of sequencing reads should not be negative. The presence of negative values due to log transformation persisted in the following tasks, so I got the cleaned counts from A1 and normalized them without log transformation.
 
 #### P-value calculation
 <img width="556" alt="Screenshot 2024-03-13 at 23 43 42" src="https://github.com/bcb420-2024/Yunyi_Cheng/assets/55462866/d18777db-2e45-4bf9-b81c-041c96ac07d7">
-When calculating top hits, all statistics are the same for all genes. It was found out that I did not set up the design matrix and reference correctly.
+
+- All statistics are the same for all genes when calculating output hits. It was found out that I did not set up the design matrix and reference correctly.
+
+- I also got `Warning: Zero sample variances detected, have been offset away from zero` due to genes not expressed in any of the samples.
+
+<img width="612" alt="Screenshot 2024-03-15 at 00 06 57" src="https://github.com/bcb420-2024/Yunyi_Cheng/assets/55462866/e5cd0d1c-eb43-4bdc-bc53-40f01b4d53fb">
+
+- Initially, only one gene passed FDR correction, and that's because my design matrix has flaws.
 
 # Conclusions and Takeaways
 - Check for reading function parameters before using.
 
-- 
+- Choose normalization methods wisely as different methods will have different outcomes, and some are unwanted.
 
 # Future Goals
 
