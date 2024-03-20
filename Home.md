@@ -28,7 +28,7 @@ I am Yunyi Cheng, a double specialist in Computer Science and Computational Biol
     1. [Dataset Selection](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/Assignment-%231:-Dataset-Selection)
     2. [Document](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/Assignment-%231:-Document)
 4. [Annotation Source](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/Annotation-Source)
-5. [G: Profiler](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/G:Profiler)
+5. [G: Profiler](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/G:-Profiler)
 6. Assignment #2: Differential Gene expression and Preliminary ORA
     1. [Document](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/Assignment-%232:-Document)
 
