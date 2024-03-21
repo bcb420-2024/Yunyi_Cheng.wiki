@@ -60,10 +60,11 @@ I created a table that contains answers to the above questions for better visual
 |    | Mesenchymal   |  Immunoreactive  |
 |----|----|----|
 | Top Gene Set | HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDBHALLMARK%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION | HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDBHALLMARK%HALLMARK_INTERFERON_ALPHA_RESPONSE |
-| p-value | 0.000 | 0.000 |
-| ES | 0.87 | -0.86 |
-| NES | 2.55 | -2.85 |
-| # Genes in Leading Edge  | 146 | 79 |
+| p-value | 0.0 | 0.0 |
+| ES | 0.8653797 | -0.8557666 |
+| NES | 2.548277 | -2.847032 |
+| FDR | 0.0 | 0.0 |
+| #Genes in Leading Edge  | 146 | 79 |
 | Top Gene  | [FBN1](https://ensembl.org/Search/Results?q=FBN1) | [PROCR](https://ensembl.org/Search/Results?q=PROCR) |
 
 
