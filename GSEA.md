@@ -1,11 +1,11 @@
 # Overview
 Given the ranked list comparing mesenchymal and immunoreactive ovarian cancer subtypes(mesenchymal genes have positive scores, immunoreactive have negative scores), perform a GSEA pre-ranked analysis using the following parameters:
 
-[mesenchymal vs immuno rank file](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
-genesets from the [baderlab geneset](https://download.baderlab.org/EM_Genesets/current_release/Human/symbol/) collection from March 1, 2024, containing GO biological process, no IEA and pathways, and no PFOCR.
-maximum geneset size of 200
-minimum geneset size of 15
-gene set permutation
+- [mesenchymal vs immuno rank file](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
+- genesets from the [baderlab geneset](https://download.baderlab.org/EM_Genesets/current_release/Human/symbol/) collection from March 1, 2024, containing GO biological process, no IEA and pathways, and no PFOCR
+- maximum geneset size of 200
+- minimum geneset size of 15
+- gene set permutation
 
 ## Objective
 
