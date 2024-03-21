@@ -36,7 +36,7 @@ I loaded the required files downloaded from the previous part and configured the
 
 <img width="912" alt="Screenshot 2024-03-21 at 01 04 51" src="https://github.com/bcb420-2024/Yunyi_Cheng/assets/55462866/a89d6549-1dd1-4c37-8c80-f502dc5e20cf">
 
-## Download GSEA
+## Run GSEA
 Then I clicked on the `run` button, waited for a while and got my report.
 
 <img width="264" alt="Screenshot 2024-03-21 at 00 48 48" src="https://github.com/bcb420-2024/Yunyi_Cheng/assets/55462866/64526cb9-7ca8-422c-a694-3f3db8b83a4a">
