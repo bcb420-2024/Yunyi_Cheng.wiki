@@ -32,11 +32,13 @@ I downloaded GSEA software from its [website](https://www.gsea-msigdb.org/gsea/d
 <img width="857" alt="Screenshot 2024-03-21 at 01 29 45" src="https://github.com/bcb420-2024/Yunyi_Cheng/assets/55462866/ea1bb0fe-e63b-4cf3-b776-a1fed0bfd80c">
 
 ## Load Files and Configure Parameters
-I loaded the required files downloaded from the previous part and configured the parameters as per assignment instructions
+I loaded the required files downloaded from the previous part and configured the parameters as per assignment instructions.
+
 <img width="912" alt="Screenshot 2024-03-21 at 01 04 51" src="https://github.com/bcb420-2024/Yunyi_Cheng/assets/55462866/a89d6549-1dd1-4c37-8c80-f502dc5e20cf">
 
 ## Download GSEA
 Then I clicked on the `run` button, waited for a while and got my report.
+
 <img width="264" alt="Screenshot 2024-03-21 at 00 48 48" src="https://github.com/bcb420-2024/Yunyi_Cheng/assets/55462866/64526cb9-7ca8-422c-a694-3f3db8b83a4a">
 
 
