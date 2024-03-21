@@ -9,8 +9,8 @@ Given the ranked list comparing mesenchymal and immunoreactive ovarian cancer su
 
 ## Objective
 
-- [X] Read and learn to run GSEA from [this tutorial](https://baderlab.github.io/CBW_Pathways_2023/gsea-lab.html)
-- [X] Perform GSEA pre-ranked analysis using the required parameters
+- [X] Read and learn to run GSEA from [this tutorial](https://baderlab.github.io/CBW_Pathways_2023/gsea-lab.html).
+- [X] Perform GSEA pre-ranked analysis using the required parameters.
 - [X] Document my progress as an entry in Wiki.
 
 ## Time Commitment
