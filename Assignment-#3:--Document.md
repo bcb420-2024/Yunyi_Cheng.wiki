@@ -42,12 +42,18 @@
 
 ### Visualize Geneset Enrichment Analysis in Cytoscape
 
-
 #### Running Cytoscape in Notebook
 - I first tried to use package `RCy3` which allows for controlling Cytoscape from within R. I got many errors, including but not limited to `Oh no! I can't find Cytoscape. RCy3 can not continue! Please check that Cytoscape is running, CyREST is installed and your base.url parameter is correct.` and `Error in cyrestGET("version", base.url = base.url) : 
   object 'res' not found`. I tried troubleshooting the issues, but the issues persist, so I assume that it could be because I am using Docker. Then I switched to desktop Cytoscape and it worked fine.
 
+#### Creating Enrichment Map
+<img width="554" alt="Screenshot 2024-04-03 at 16 26 21" src="https://github.com/bcb420-2024/Yunyi_Cheng/assets/55462866/2ddf9cb9-3ecc-4307-a326-df40a294b948">
 
+- I kept getting this error, and I checked the types of values in the files passed to Cytoscape but they are no unwanted strings. At last, I realized there was a problem while reformatting the column `Rank at Max`, resulting in an unwanted datatype.
+
+<img width="554" alt="Screenshot 2024-04-03 at 17 17 24" src="https://github.com/bcb420-2024/Yunyi_Cheng/assets/55462866/f7ca95a5-7af4-4061-933c-6d5f4b522c59">
+
+- I got this error while initializing the enrichment map for the first time. It was because the filters are set too stringent. I relaxed them a bit and the problem was solved.
 
 # Conclusions and Takeaways
 - 
