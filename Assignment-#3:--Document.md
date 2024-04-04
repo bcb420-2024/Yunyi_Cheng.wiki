@@ -56,7 +56,7 @@
 - I got this error while initializing the enrichment map for the first time. It was because the filters are set too stringent. I relaxed them a bit and the problem was solved.
 
 # Conclusions and Takeaways
-- 
+- Be careful of the data manipulation methods. They will create unwanted data types unexpectedly.
 
 # Future Goals
 
