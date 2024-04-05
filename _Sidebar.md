@@ -12,7 +12,7 @@
     1. [Document](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/Assignment-%232:-Document)
 7. [GSEA](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/GSEA)
 8. Assignment #3：Data set Pathway and Network Analysis
-    1. [Document]（https://github.com/bcb420-2024/Yunyi_Cheng/wiki/Assignment-%233:--Document）
+    1. [Document](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/Assignment-%233:--Document）
 
 ## Literature Review
 1. [5 Pillars of Reproducibility](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/The-Five-Pillars-of-Computational-Reproducibility:-Bioinformatics-and-Beyond)
