@@ -16,4 +16,4 @@
 
 ## Literature Review
 1. [5 Pillars of Reproducibility](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/The-Five-Pillars-of-Computational-Reproducibility:-Bioinformatics-and-Beyond)
-2. [Pipelines with Bioinformatics Workflow Managers](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/_new)
+2. [Pipelines with Bioinformatics Workflow Managers](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/Reproducible,-scalable,-and-shareable-analysis-pipelines-with-bioinformatics-workflow-managers)
