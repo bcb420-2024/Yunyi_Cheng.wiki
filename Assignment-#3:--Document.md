@@ -1,27 +1,54 @@
 # Overview
+In Assignment #1, we cleaned and normalized a dataset from a recent
+study on sex-dependent gene expression changes in Parkinson's
+disease(PD) [@Tranchevent2023]. We downloaded the dataset ( GEO id
+**GSE168496**) and cleaned incorrect values, duplicates, and data points
+which could not be mapped to HUGO symbols. Furthermore, we reformatted
+the data frame so that its column name contains metadata information.
+Afterwards, we normalized it and performed some statistical measures.
+The final cleaned dataset awaiting further analysis has coverage of
+28904 genes and contains 16 samples, with the following conditions:
 
+|        | Ctrl | PD  |
+|--------|------|-----|
+| Male   | 5    | 5   |
+| Female | 3    | 3   |
+
+For more information regarding Assignment #1, please consult its [R
+Notebook](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/Assignment-%231:-Document).
+
+In Assignment #2, we took the normalized expression data that was
+created in Assignment #1 and rank the genes according to differential
+expression. There are 240 differentially expressed genes with p-value \<
+0.05 and 11 genes have FDR \< 0.1. After the list was ranked we
+performed thresholded over-representation analysis to highlight dominant
+themes in our top set of genes using G:Profiler. With thresholds FDR \<
+0.1, term size \<= 200, and \|logFC\| \> 0.25, there are 92 genes in
+total, with 91 genes being up-regulated 1 gene being down-regulated.
+
+For more information regarding Assignment #2, please consult its [R
+Notebook](https://github.com/bcb420-2024/Yunyi_Cheng/wiki/Assignment-%232:-Document).
 
 ## Objective
+In this notebook, we will take the ranked data that was created in
+Assignment #2 and perform a non-thresholded pathway analysis.
 
-- [X] 
-- [X] 
-- [X] 
+- [X] Non-thresholded GSEA.
+- [X] Creating map from GSEA result with Cytoscape.
+- [X] Interpretation and dark matter analysis.
 - [X] Document my progress as a new entry in the journal.
 
 ## Time Commitment
 
 | Estimated| Actual |
 | -------- | ------- |
-| 10 hour  | 11 hour 15 mins|
+| 10 hour  | 12 hour 45 mins|
 
 # Content
 ## Work Not Documented in Notebook
 
-- Tried running Cytoscape in R Notebook and failed, thus switched to using Cytoscape desktop application.
-- 
-- 
-- 
-
+- Tried running Cytoscape in R Notebook and failed, debugging takes a long time, thus switched to using Cytoscape desktop application.
+- Tried to plot the heatmap for dark matter analysis but dark matter analysis contains uncommon result, cannot be plotted.
 
 ## Problems Encountered
 
@@ -55,9 +82,15 @@
 
 - I got this error while initializing the enrichment map for the first time. It was because the filters are set too stringent. I relaxed them a bit and the problem was solved.
 
+### Interpretation and Post-analysis
+- Tried to plot the heatmap for dark matter analysis but dark matter analysis contains uncommon result, cannot be plotted.
+
 # Conclusions and Takeaways
 - Be careful of the data manipulation methods. They will create unwanted data types unexpectedly.
 
 # Future Goals
 
 - [X] Complete paper reading assignments.
+
+# References
+- Tranchevent, Léon-Charles, Rashi Halder, and Enrico Glaab. 2023. “Systems Level Analysis of Sex-Dependent Gene Expression Changes in Parkinson’s Disease.” NPJ Parkinson’s Disease 9 (1): 8. https://doi.org/10.1038/s41531-023-00446-8.
