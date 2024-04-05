@@ -23,4 +23,4 @@ Introduction of a continuous generalization of the NB distribution, rewriting co
 The enhancements have significantly improved edgeR's accuracy in differential expression analysis, particularly for small counts, and its efficiency in processing large datasets.
 
 # Takeaway
-> The updates allow for improving the accuracy of differential expression analysis for low abundance genes and enhancing computational efficiency to accommodate the analysis of larger datasets.
+> The updates improve the accuracy of differential expression analysis for low-abundance genes and enhance computational efficiency to accommodate the analysis of larger datasets.
